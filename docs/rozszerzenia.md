@@ -48,3 +48,14 @@ Import automatyczny: rozpakowanie, kolejność rozdziałów (tagi ID3 / nazwy pl
 ponownego kodowania), wpis do biblioteki, komunikat głosowy „Masz nową książkę: …”. W panelu: poprawa tytułu
 i autora (tak, jak asystent ma je wymawiać) i usuwanie przesłuchanych książek. Bot Telegram nie nadaje się
 (limit rozmiaru plików dla botów).
+
+### Wariant preferowany: biblioteka na NAS opiekuna (ustalone 10.12.2026)
+- Na NAS folder `Audiobooki Babci`. Opiekun wrzuca tam kupione książki (jeden podfolder na tytuł).
+- NAS i Pi w tej samej sieci Tailscale. NAS: osobny użytkownik **tylko do odczytu** i tylko do tego folderu.
+  Tailscale ACL: Pi może łączyć się wyłącznie z NAS-em i wyłącznie po SMB lub NFS.
+- **Synchronizacja, nie odtwarzanie na żywo:** Pi co noc (i na żądanie z panelu) kopiuje nowe książki na lokalny
+  dysk (rsync/rclone). Babcia słucha z lokalnej kopii, więc działa także, gdy NAS albo internet nie działa.
+  Książek w trakcie słuchania nie usuwamy, nawet jeśli znikną z NAS-a.
+- Pojemność: karta 64 GB mieści kilkadziesiąt książek. Przy większej bibliotece pendrive albo dysk USB na stałe.
+- Do ustalenia: model NAS-a (Tailscale jest dostępny jako pakiet na popularnych NAS-ach, do potwierdzenia
+  dla konkretnego modelu).
