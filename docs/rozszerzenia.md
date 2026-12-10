@@ -38,3 +38,13 @@ Priorytety Babci:
      (np. Sonos, wymagany plan Unlimited). Nieoficjalne biblioteki łamią regulamin, więc odrzucone.
      Jedyna legalna droga: głośnik Sonos + sterowanie nim z asystenta. Wady: koszt, dźwięk poza ReSpeakerem
      (brak AEC, więc „stop” w trakcie czytania słyszalny gorzej), dodatkowe urządzenie. Decyzja opiekuna.
+
+### Dodawanie kupionych audiobooków (do zrobienia w etapie 4, panel w etapie 6)
+Opiekun pobiera plik ze sklepu (zwykle ZIP z plikami MP3) i przekazuje go na urządzenie jednym z trzech sposobów:
+1. **Panel opiekuna** (przez Tailscale): „Dodaj książkę”, wybór pliku ZIP/MP3 albo wklejenie linku pobierania.
+2. **Pendrive** przy wizycie: włożony do stacji, import automatyczny, Babcia dostaje komunikat.
+3. **Folder sieciowy** przez Tailscale (alternatywa dla panelu; Taildrop do sprawdzenia).
+Import automatyczny: rozpakowanie, kolejność rozdziałów (tagi ID3 / nazwy plików), pomiar głośności (bez
+ponownego kodowania), wpis do biblioteki, komunikat głosowy „Masz nową książkę: …”. W panelu: poprawa tytułu
+i autora (tak, jak asystent ma je wymawiać) i usuwanie przesłuchanych książek. Bot Telegram nie nadaje się
+(limit rozmiaru plików dla botów).
