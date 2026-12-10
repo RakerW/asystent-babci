@@ -64,3 +64,9 @@ i autora (tak, jak asystent ma je wymawiać) i usuwanie przesłuchanych książe
 Format pendrive'a: exFAT. Struktura: jeden folder na książkę, `Autor - Tytuł/`, w środku pliki MP3 rozdziałów
 (z ZIP-a ze sklepu, rozpakowane albo nie). Po włożeniu: import automatyczny, a na koniec komunikat dla opiekuna:
 „Skopiowałam książki, możesz wyjąć pendrive”.
+
+### NAS opiekuna: QNAP (10.12.2026)
+Opiekun ma kilka NAS-ów QNAP. Do ustalenia przy wdrożeniu NAS (po pendrive): model, wersja systemu (QTS / QuTS hero),
+czy Tailscale już działa na NAS-ie. Plan bez zmian: osobny użytkownik tylko do odczytu, jeden udostępniony folder
+`Audiobooki Babci`, nocna synchronizacja na kartę/dysk Pi, Babcia zawsze słucha z lokalnej kopii.
+Aktualny stan aplikacji Tailscale i rsync/SMB na QNAP sprawdzić w sieci w momencie wdrożenia.
