@@ -1,0 +1,28 @@
+# Rozszerzenia uzgodnione po etapie 0
+
+## Etap 5b: kamera i czytanie na głos (po funkcjach opiekuńczych)
+Sprzęt: Raspberry Pi Camera Module 3 (autofokus) na taśmie CSI, kamera w obudowie skierowana w dół
+na podkładkę z wyczuwalnymi brzegami. Zdjęcie tylko na polecenie, usuwane po odczycie.
+Rozpoznawanie: Claude (vision); offline Tesseract (tylko druk).
+
+Priorytety Babci:
+1. **Informacje dla pacjenta (ulotki):** najpierw rozpoznanie leku z pudełka (nazwa, dawka), potem
+   pobranie oficjalnej ulotki z Rejestru Produktów Leczniczych (do sprawdzenia: dostęp i format) i czytanie
+   wybranych części na żądanie („jak brać”, „skutki uboczne”, „czy mogę z innym lekiem”: tylko treść ulotki,
+   bez porad, odesłanie do lekarza lub farmaceuty). Ulotka papierowa jako zapas: strona po stronie.
+2. **Wyniki badań:** odczyt wartości i zakresów referencyjnych z wydruku, wskazanie wartości oznaczonych
+   przez laboratorium jako poza normą, bez interpretacji medycznej („warto pokazać lekarzowi”).
+   Wysłanie zdjęcia rodzinie tylko na wyraźną prośbę Babci.
+3. **Fragment gazety lub książki:** odczyt strony lub artykułu z kamery (gazeta złożona do jednej kolumny lub
+   strony, książka otwarta: dwie strony). Do dłuższego czytania lepsze audiobooki i teksty (poniżej).
+
+## Audiobooki i książki z pamięcią miejsca (etap 4)
+- Źródła: Wolne Lektury (audiobooki czytane przez lektorów, teksty), własne pliki MP3 bez DRM,
+  podcasty RSS, książki tekstowe z Wolnych Lektur czytane głosem TTS (gdy brak audiobooka).
+  Serwisy z DRM (np. Storytel, Audioteka, Empik Go) nie mają legalnego API, więc do weryfikacji.
+- Pamięć: dla każdej książki rozdział i pozycja w SQLite, zapis co ok. 15 s i przy każdym zatrzymaniu.
+  Kilka książek „w trakcie” naraz.
+- Wznawianie: cofnięcie o ok. 30 s i krótkie przypomnienie („Skończyłaś w rozdziale trzecim…”).
+- Polecenia: „czytaj dalej”, „cofnij trochę”, „od początku rozdziału”, „następny rozdział”, „wolniej / szybciej”,
+  „głośniej / ciszej”, „o czym była ta książka?”, „wyłącz za pół godziny” (wyłącznik czasowy).
+- Przypomnienia o lekach przerywają czytanie, a potem automatycznie je wznawiają.
