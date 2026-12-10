@@ -26,3 +26,15 @@ Priorytety Babci:
 - Polecenia: „czytaj dalej”, „cofnij trochę”, „od początku rozdziału”, „następny rozdział”, „wolniej / szybciej”,
   „głośniej / ciszej”, „o czym była ta książka?”, „wyłącz za pół godziny” (wyłącznik czasowy).
 - Przypomnienia o lekach przerywają czytanie, a potem automatycznie je wznawiają.
+
+### Preferencje Babci i serwisy płatne (10.12.2026)
+- Gatunki: **klasyka i powieści obyczajowe, tylko po polsku**.
+- Kolejność źródeł:
+  1. **Wolne Lektury:** darmowa klasyka. Na starcie sprawdzić katalog `/api/audiobooks/` (host zablokowany
+     w sesji chmurowej; sprawdzić z komputera opiekuna).
+  2. **Kupione pliki MP3 ze znakiem wodnym (bez DRM)**, np. taniaksiazka.pl, Woblink: powieści obyczajowe.
+     Legalne do odtwarzania na własnym urządzeniu; pozycja zapamiętywana przez asystenta.
+  3. **Storytel** (opiekun ma abonament): brak publicznego API. Oficjalne integracje tylko u partnerów
+     (np. Sonos, wymagany plan Unlimited). Nieoficjalne biblioteki łamią regulamin, więc odrzucone.
+     Jedyna legalna droga: głośnik Sonos + sterowanie nim z asystenta. Wady: koszt, dźwięk poza ReSpeakerem
+     (brak AEC, więc „stop” w trakcie czytania słyszalny gorzej), dodatkowe urządzenie. Decyzja opiekuna.
