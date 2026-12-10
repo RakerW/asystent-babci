@@ -59,3 +59,8 @@ i autora (tak, jak asystent ma je wymawiać) i usuwanie przesłuchanych książe
 - Pojemność: karta 64 GB mieści kilkadziesiąt książek. Przy większej bibliotece pendrive albo dysk USB na stałe.
 - Do ustalenia: model NAS-a (Tailscale jest dostępny jako pakiet na popularnych NAS-ach, do potwierdzenia
   dla konkretnego modelu).
+
+### Decyzja (10.12.2026): na start pendrive, NAS później
+Format pendrive'a: exFAT. Struktura: jeden folder na książkę, `Autor - Tytuł/`, w środku pliki MP3 rozdziałów
+(z ZIP-a ze sklepu, rozpakowane albo nie). Po włożeniu: import automatyczny, a na koniec komunikat dla opiekuna:
+„Skopiowałam książki, możesz wyjąć pendrive”.
