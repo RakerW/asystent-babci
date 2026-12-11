@@ -70,3 +70,9 @@ Opiekun ma kilka NAS-ów QNAP. Do ustalenia przy wdrożeniu NAS (po pendrive): m
 czy Tailscale już działa na NAS-ie. Plan bez zmian: osobny użytkownik tylko do odczytu, jeden udostępniony folder
 `Audiobooki Babci`, nocna synchronizacja na kartę/dysk Pi, Babcia zawsze słucha z lokalnej kopii.
 Aktualny stan aplikacji Tailscale i rsync/SMB na QNAP sprawdzić w sieci w momencie wdrożenia.
+
+### Decyzja (11.12.2026): test czytania na kamerce Logitech USB opiekuna
+Pierwsze próby etapu 5b robimy na posiadanej kamerce Logitech (USB, UVC, bez sterowników). Docelowo, jeśli
+jakość wystarczy, zostaje; jeśli nie, kupujemy Raspberry Pi Camera Module 3 w wersji standardowej (SC0872,
+nie NoIR, nie Wide). Do sprawdzenia: model kamerki (autofocus?), ostrość kartki A4 z 30–40 cm, czytelność
+drobnego druku ulotki, sposób zamocowania nad podkładką.
